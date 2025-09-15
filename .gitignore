@@ -1,0 +1,10 @@
+# Virtual environment directory
+.venv/
+
+# Compiled Python bytecode files
+__pycache__/
+
+# Environment variables
+.env
+
+
